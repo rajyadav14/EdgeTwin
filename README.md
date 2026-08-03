@@ -4,6 +4,14 @@ CloudEdge Lab Enterprise is a visual multi-CDN and multi-cloud digital twin. It 
 
 It is designed for architecture reviews, SRE game days, incident training, cache optimization, resilience testing and evidence-led RCA generation.
 
+<img width="1535" height="674" alt="Screenshot 2026-08-03 at 8 47 53 PM" src="https://github.com/user-attachments/assets/2d56fda5-a248-48eb-a87c-d284b3cef6e9" />
+
+
+
+
+
+
+
 ## What makes this edition different
 
 - Animated packet movement using the route actually selected by the simulator.
