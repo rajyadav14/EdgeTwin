@@ -1,0 +1,12 @@
+streamlit>=1.36
+simpy>=4.1
+networkx>=3.3
+pandas>=2.2
+numpy>=1.26
+plotly>=5.22
+scikit-learn>=1.5
+requests>=2.32
+duckdb>=1.0
+pydantic>=2.8
+python-dotenv>=1.0
+pytest>=8.2

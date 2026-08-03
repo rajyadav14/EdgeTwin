@@ -1,0 +1,1 @@
+{"name":"Primary Cloud Region Outage","failure_type":"cloud_provider","failure_start_s":60,"failure_duration_s":120,"failure_severity":0.95,"primary_cloud":"AWS","secondary_cloud":"Azure","origin_failover_enabled":true}

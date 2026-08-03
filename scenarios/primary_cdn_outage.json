@@ -1,0 +1,1 @@
+{"name":"Primary CDN Provider Outage","traffic_pattern":"normal","failure_type":"cdn_provider","failure_start_s":60,"failure_duration_s":120,"failure_severity":0.98,"multi_cdn_enabled":true,"primary_cdn":"CloudFront","secondary_cdn":"Cloudflare","cdn_traffic_split":0.85}

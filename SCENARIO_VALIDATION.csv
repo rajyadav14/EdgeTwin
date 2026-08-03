@@ -1,0 +1,26 @@
+scenario,requests,availability,incident_error_rate,failovers,blocked,dropped,retries,stale_reads,overload_events,p95_ms
+Healthy Multi-CDN / Multi-Cloud,2418,1.0,0.0,0,0,0,0,0,0,134.2
+Global E-commerce Sale,6773,0.9869,0.0153,191,57,32,0,0,170,134.1
+Streaming Premiere with Origin Shield,8664,0.9986,0.002,0,0,12,0,0,0,178.9
+India Regional Surge,5287,0.9824,0.0277,235,61,32,0,0,207,143.5
+Primary CDN Provider Outage,2472,0.7435,0.4182,777,136,498,0,0,389,1392.8
+Primary Cloud Region Outage,2443,0.9595,0.068,173,26,73,0,0,70,167.9
+Cloud Interconnect Degradation,2418,0.9921,0.0133,0,0,19,42,0,0,506.2
+Cross-Cloud Replication Lag,4801,1.0,0.0,0,0,0,0,158,0,143.5
+DNS Steering Failure,2435,0.6842,0.5285,0,0,769,0,0,0,2041.6
+WAF Bot and Credential Attack,5729,1.0,0.0,0,4979,0,0,0,0,46.6
+Cache-Busting Query Attack,5678,0.9613,0.0665,372,3584,105,0,0,336,809.9
+Global Cache Purge Storm,2437,0.9885,0.0194,68,6,22,0,0,14,140.0
+Software Release Download Spike,7626,0.9976,0.0035,0,0,18,0,0,0,473.7
+Gaming Launch API Saturation,5531,0.912,0.1079,0,0,487,0,0,0,1462.4
+API Gateway Quota Exhaustion,4733,0.8988,0.1288,0,479,0,0,0,0,711.1
+Identity Provider Authentication Failure,4801,0.8767,0.1544,0,0,592,0,0,0,979.8
+Origin Configuration Rollout Error,2436,0.9142,0.1435,0,0,209,0,0,0,766.2
+Regional Capacity Exhaustion,5184,0.9639,0.0571,352,136,51,0,0,310,151.0
+Origin Datacenter Outage,2420,0.9669,0.0556,206,25,55,0,0,69,151.3
+Edge POP Failure,5201,0.7729,0.3587,1964,170,1011,0,0,478,1267.9
+Packet Loss and Retry Storm,2418,0.9959,0.007,0,0,10,87,0,0,137.8
+Database Saturation,4801,0.9044,0.1197,0,0,459,0,0,0,1491.4
+Object Storage Read Errors,2418,0.9541,0.0776,0,0,111,0,0,0,800.5
+Expired TLS Certificate,2444,0.4104,1.0,0,1441,0,0,0,0,550.5
+Route Leak / Suboptimal Path,2418,0.9913,0.0147,0,0,21,13,0,0,549.0

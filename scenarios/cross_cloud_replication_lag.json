@@ -1,0 +1,1 @@
+{"name":"Cross-Cloud Replication Lag","traffic_pattern":"mobile_api","failure_type":"replication_lag","failure_start_s":60,"failure_duration_s":120,"failure_severity":0.75,"active_active":true,"data_replication":"async","replication_lag_ms":1600}

@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Test/cache/tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit cache/state
+.streamlit/secrets.toml
+
+# OS/editor
+.DS_Store
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local database/runtime artifacts
+*.duckdb-wal
+*.duckdb.tmp
